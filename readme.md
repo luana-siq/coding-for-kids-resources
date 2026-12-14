@@ -28,7 +28,7 @@
 
 * Inteligência Artificial para crianças<br>
   * <a href="https://hourofai.org/en-US/activities">Hora da IA</a>: Platafiorma de Jogos e atividades simples sobre IA<br>
-  * <a href="https://studio.code.org/courses/dance-ai-2023/units/1/lessons/1/levels/1">Festa dançante edição IA</a>: Jogo (baseado em programação com blocos) onde você usa uma IA para gerar fundos, temas e muito mais. +12 anos<br>
+  * <a href="https://studio.code.org/courses/dance-ai-2023/units/1/lessons/1/levels/2">Festa dançante edição IA</a>: Jogo (baseado em programação com blocos) onde você usa uma IA para gerar fundos, temas e muito mais. +12 anos<br>
 <br>
 
 * Ferramentas online e baixáveis para uso em sala de aula: <br>
