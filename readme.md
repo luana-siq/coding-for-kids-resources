@@ -4,7 +4,6 @@
   * <a href="https://game.rodocodo.com/hour-of-code/?_gl=1*1stvi7h*_ga*MTM3MTQwMDI4My4xNzYzNjYyMzU0*_ga_2SJQ2SJ602*czE3NjM2NjIzNTQkbzEkZzAkdDE3NjM2NjIzNTQkajYwJGwwJGgxNTQzNTQ3MjIz">Robo Codo</a>: Dividido entre idades de 4-7 anos e 8-11 anos<br>
   * <a href="https://runmarco.com/">Run, Marco!</a>: Indicado para idades entre 7-12 anos (crianças alfabetizadas).<br>
   * <a href="https://blockly.games/">Blockly Games</a>: Atividades para crianças alfabetizadas (8-12 anos)<br>
-  * <a href="https://www.google.com/logos/2017/logo17/logo17.html?hl=pt-BR">Google Doodle para programação</a>: Indicado para crianças não alfabetizadas. Contempla até loops.<br>
   * <a href="https://codecombat.com/">Code Combat</a>: Depois do cadastro de professor e de turma, ensine Pyhton, Javascript, C++ ou Java para crianças de 7 a 12 anos.<br>
   * <a href="https://silentteacher.toxicode.fr/">Silent Teacher Javascript</a>: Ensine Javascript para alunos a partir de 12 anos.<br>
   * <a href="https://silentteacher.toxicode.fr/hour_of_code.html?theme=basic_python">Silent Teacher Python</a>: Ensine Python para crianças a partir de 12 anos.<br>
